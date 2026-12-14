@@ -1,8 +1,8 @@
 {
  "name": "KB GitHub开源集合 (LCSign版)",
- "identifier": "kb01111.lcsign.converted",
- "subtitle": "51 direct GitHub Release IPAs — emulators, tweaked apps and dev tools, auto-updated",
- "description": "SideStore/AltStore source with 51 direct upstream GitHub Release IPAs. Emulators, open-source apps, modified clients and developer tools — every package links to its original GitHub release, with no repacks. Alpha, beta and nightly builds are labelled previews. All listings are checked by a scheduled updater. Add via SideStore: Settings > Sources > Add Source > https://kb01111.github.io/Sideload-Sources/source.json Converted: latest version flattened to top level for LCSign/ESign/QuanNengQian parsers; all lock=0.",
+ "identifier": "kb.lcsign.converted",
+ "subtitle": "52 direct GitHub Release IPAs — emulators, tweaked apps and dev tools, auto-updated",
+ "description": "SideStore/AltStore source with 52 direct upstream GitHub Release IPAs. Emulators, open-source apps, modified clients and developer tools — every package links to its original GitHub release, with no repacks. Alpha, beta and nightly builds are labelled previews. All listings are checked by a scheduled updater. Add via SideStore: Settings > Sources > Add Source > https://kb01111.github.io/Sideload-Sources/source.json Converted: latest version flattened to top level for LCSign/ESign/QuanNengQian parsers; all lock=0.",
  "message": "转换版：全部免费、无解锁（lock=0），IPA 直连原下载地址。",
  "iconURL": "https://github.com/KB01111.png",
  "sourceicon": "https://github.com/KB01111.png",
@@ -623,23 +623,23 @@
    "icon": "https://github.com/BandarHL.png",
    "tintColor": "1DA1F2",
    "category": "social",
-   "version": "6.11.1",
-   "versionDate": "2026-12-10T04:11:02Z",
-   "versionDescription": "NeoFreeBird v6.11.1 modified X/Twitter build; embedded app version 12.51. Requires iOS 15.4 or later.",
-   "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.11.1/NeoFreeBird-sideloaded-X_6.11.1_12.51.ipa",
-   "down": "https://github.com/NeoFreeBird/app/releases/download/v6.11.1/NeoFreeBird-sideloaded-X_6.11.1_12.51.ipa",
-   "size": 268396838,
+   "version": "7.4.2",
+   "versionDate": "2026-12-10T22:04:15Z",
+   "versionDescription": "NeoFreeBird v7.4.2 modified X/Twitter build; embedded app version 12.51. Requires iOS 15.4 or later.",
+   "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.2/NeoFreeBird-sideloaded-X_7.4.2_12.51.ipa",
+   "down": "https://github.com/NeoFreeBird/app/releases/download/v7.4.2/NeoFreeBird-sideloaded-X_7.4.2_12.51.ipa",
+   "size": 268423146,
    "minOSVersion": "15.4",
    "type": 0,
    "lock": "0",
    "isLanZouCloud": "0",
    "versions": [
     {
-     "version": "6.11.1",
-     "date": "2026-12-10T04:11:02Z",
-     "size": 268396838,
-     "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.11.1/NeoFreeBird-sideloaded-X_6.11.1_12.51.ipa",
-     "localizedDescription": "NeoFreeBird v6.11.1 modified X/Twitter build; embedded app version 12.51. Requires iOS 15.4 or later.",
+     "version": "7.4.2",
+     "date": "2026-12-10T22:04:15Z",
+     "size": 268423146,
+     "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.2/NeoFreeBird-sideloaded-X_7.4.2_12.51.ipa",
+     "localizedDescription": "NeoFreeBird v7.4.2 modified X/Twitter build; embedded app version 12.51. Requires iOS 15.4 or later.",
      "minOSVersion": "15.4"
     },
     {
@@ -1225,11 +1225,11 @@
    "tintColor": "9146FF",
    "category": "entertainment",
    "version": "32.4",
-   "versionDate": "2026-12-08T14:14:48Z",
-   "versionDescription": "TwitchAdBlock fork v32.4-0.1.32; bundled Twitch 32.4. No-plugins IPA. Requires iOS 16.4 or later.",
-   "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.32/tv.twitch-32.4-TwitchAdBlock-0.1.32-no-plugins.ipa",
-   "down": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.32/tv.twitch-32.4-TwitchAdBlock-0.1.32-no-plugins.ipa",
-   "size": 188579172,
+   "versionDate": "2026-12-13T05:09:28Z",
+   "versionDescription": "TwitchAdBlock fork v32.4-0.1.33; bundled Twitch 32.4. No-plugins IPA. Requires iOS 16.4 or later.",
+   "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.33/tv.twitch-32.4-TwitchAdBlock-0.1.33-no-plugins.ipa",
+   "down": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.33/tv.twitch-32.4-TwitchAdBlock-0.1.33-no-plugins.ipa",
+   "size": 188683339,
    "minOSVersion": "16.4",
    "type": 0,
    "lock": "0",
@@ -1237,10 +1237,10 @@
    "versions": [
     {
      "version": "32.4",
-     "date": "2026-12-08T14:14:48Z",
-     "size": 188579172,
-     "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.32/tv.twitch-32.4-TwitchAdBlock-0.1.32-no-plugins.ipa",
-     "localizedDescription": "TwitchAdBlock fork v32.4-0.1.32; bundled Twitch 32.4. No-plugins IPA. Requires iOS 16.4 or later.",
+     "date": "2026-12-13T05:09:28Z",
+     "size": 188683339,
+     "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.33/tv.twitch-32.4-TwitchAdBlock-0.1.33-no-plugins.ipa",
+     "localizedDescription": "TwitchAdBlock fork v32.4-0.1.33; bundled Twitch 32.4. No-plugins IPA. Requires iOS 16.4 or later.",
      "minOSVersion": "16.4"
     },
     {
@@ -1568,17 +1568,25 @@
    "icon": "https://github.com/FrizzleM.png",
    "tintColor": "00C7BE",
    "category": "utilities",
-   "version": "2.4.2",
-   "versionDate": "2026-12-07T09:15:00Z",
-   "versionDescription": "SideInstaller upstream release v2.4.2; embedded app version 2.4.2. Requires iOS 17.4 or later.",
-   "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.2/SideInstaller.ipa",
-   "down": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.2/SideInstaller.ipa",
-   "size": 12014652,
+   "version": "2.5.0",
+   "versionDate": "2026-12-10T11:15:15Z",
+   "versionDescription": "SideInstaller upstream release v2.5.0; embedded app version 2.5.0. Requires iOS 17.4 or later.",
+   "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
+   "down": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
+   "size": 12088921,
    "minOSVersion": "17.4",
    "type": 0,
    "lock": "0",
    "isLanZouCloud": "0",
    "versions": [
+    {
+     "version": "2.5.0",
+     "date": "2026-12-10T11:15:15Z",
+     "size": 12088921,
+     "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
+     "localizedDescription": "SideInstaller upstream release v2.5.0; embedded app version 2.5.0. Requires iOS 17.4 or later.",
+     "minOSVersion": "17.4"
+    },
     {
      "version": "2.4.2",
      "date": "2026-12-07T09:15:00Z",
@@ -1593,14 +1601,6 @@
      "size": 11996821,
      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.1/SideInstaller.ipa",
      "localizedDescription": "SideInstaller upstream release v2.4.1; embedded app version 2.4.1. Requires iOS 17.4 or later.",
-     "minOSVersion": "17.4"
-    },
-    {
-     "version": "2.4.0",
-     "date": "2026-11-30T22:11:26Z",
-     "size": 11989802,
-     "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.0/SideInstaller.ipa",
-     "localizedDescription": "SideInstaller upstream release v2.4.0; embedded app version 2.4.0. Requires iOS 17.4 or later.",
      "minOSVersion": "17.4"
     }
    ]
@@ -1688,17 +1688,25 @@
    "icon": "https://github.com/minh-ton.png",
    "tintColor": "30D158",
    "category": "utilities",
-   "version": "0.24.3",
-   "versionDate": "2026-12-06T23:57:57Z",
-   "versionDescription": "Reynard Browser upstream release 0.24.3; embedded app version 0.24.3. Requires iOS 13.0 or later.",
-   "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.3/Reynard.ipa",
-   "down": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.3/Reynard.ipa",
-   "size": 115436079,
+   "version": "0.25.0",
+   "versionDate": "2026-12-13T09:56:25Z",
+   "versionDescription": "Reynard Browser upstream release 0.25.0; embedded app version 0.25.0. Requires iOS 13.0 or later.",
+   "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.0/Reynard.ipa",
+   "down": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.0/Reynard.ipa",
+   "size": 111142431,
    "minOSVersion": "13.0",
    "type": 0,
    "lock": "0",
    "isLanZouCloud": "0",
    "versions": [
+    {
+     "version": "0.25.0",
+     "date": "2026-12-13T09:56:25Z",
+     "size": 111142431,
+     "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.0/Reynard.ipa",
+     "localizedDescription": "Reynard Browser upstream release 0.25.0; embedded app version 0.25.0. Requires iOS 13.0 or later.",
+     "minOSVersion": "13.0"
+    },
     {
      "version": "0.24.3",
      "date": "2026-12-06T23:57:57Z",
@@ -1864,17 +1872,25 @@
    "icon": "https://github.com/jhaizhou-ops.png",
    "tintColor": "4455AA",
    "category": "games",
-   "version": "0.7.3",
-   "versionDate": "2026-12-08T10:04:32Z",
-   "versionDescription": "Automatically tracked IPA from jhaizhou-ops/S2Arm, upstream release v0.7.4 (embedded app version 0.7.3). Requires iOS 18.0 or later. Automatically discovered; review upstream before installing.",
-   "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.4/S2Arm.ipa",
-   "down": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.4/S2Arm.ipa",
-   "size": 23601346,
+   "version": "0.8.1",
+   "versionDate": "2026-12-13T12:15:39Z",
+   "versionDescription": "Automatically tracked IPA from jhaizhou-ops/S2Arm, upstream release v0.8.1 (embedded app version 0.8.1). Requires iOS 18.0 or later.",
+   "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.1/S2Arm.ipa",
+   "down": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.1/S2Arm.ipa",
+   "size": 75449277,
    "minOSVersion": "18.0",
    "type": 0,
    "lock": "0",
    "isLanZouCloud": "0",
    "versions": [
+    {
+     "version": "0.8.1",
+     "date": "2026-12-13T12:15:39Z",
+     "size": 75449277,
+     "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.1/S2Arm.ipa",
+     "localizedDescription": "Automatically tracked IPA from jhaizhou-ops/S2Arm, upstream release v0.8.1 (embedded app version 0.8.1). Requires iOS 18.0 or later.",
+     "minOSVersion": "18.0"
+    },
     {
      "version": "0.7.3",
      "date": "2026-12-08T10:04:32Z",
@@ -1946,6 +1962,46 @@
      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
      "localizedDescription": "Automatically tracked IPA from huami1314/GestaltX, upstream release v1.1.1 (embedded app version 1.1.1). Requires iOS 26.0 or later. Automatically discovered; review upstream before installing.",
      "minOSVersion": "26.0"
+    }
+   ]
+  },
+  {
+   "name": "IPA Watch",
+   "bundleIdentifier": "org.ipawatch.app",
+   "bundleID": "org.ipawatch.app",
+   "developerName": "Amer Alotaibi",
+   "subtitle": "Track GitHub releases for sideloaded iOS apps",
+   "localizedDescription": "IPA Watch tracks GitHub releases for sideloaded iOS apps and hands IPAs to SideStore, AltStore, Feather or LCSign. Unsigned IPA; sideload/sign it with SideStore, AltStore, Feather or a compatible installer. MIT licensed and open source. Requires iOS 16.0 or later. An optional GitHub token is stored in the Keychain; no signing credentials are requested. The optional Local Network permission is used only for the optional device-pairing/installed-apps scan. The optional beta update-source search contacts the developer's search service (closed backend).",
+   "iconURL": "https://raw.githubusercontent.com/ahalotaibi/IPA-Watch/v1.3.1/ios/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+   "icon": "https://raw.githubusercontent.com/ahalotaibi/IPA-Watch/v1.3.1/ios/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+   "tintColor": "59A6FF",
+   "category": "utilities",
+   "version": "1.3.4",
+   "versionDate": "2026-12-13T11:28:51Z",
+   "versionDescription": "IPA Watch upstream release v1.3.4; embedded app version 1.3.4. Requires iOS 16.0 or later.",
+   "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.4/IPA-Watch-1.3.4-unsigned.ipa",
+   "down": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.4/IPA-Watch-1.3.4-unsigned.ipa",
+   "size": 6591045,
+   "minOSVersion": "16.0",
+   "type": 0,
+   "lock": "0",
+   "isLanZouCloud": "0",
+   "versions": [
+    {
+     "version": "1.3.4",
+     "date": "2026-12-13T11:28:51Z",
+     "size": 6591045,
+     "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.4/IPA-Watch-1.3.4-unsigned.ipa",
+     "localizedDescription": "IPA Watch upstream release v1.3.4; embedded app version 1.3.4. Requires iOS 16.0 or later.",
+     "minOSVersion": "16.0"
+    },
+    {
+     "version": "1.3.3",
+     "date": "2026-12-12T11:13:45Z",
+     "size": 6633185,
+     "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.3/IPA-Watch-1.3.3-unsigned.ipa",
+     "localizedDescription": "IPA Watch upstream release v1.3.3; embedded app version 1.3.3. Requires iOS 16.0 or later.",
+     "minOSVersion": "16.0"
     }
    ]
   }
