@@ -1,0 +1,95 @@
+{
+ "name": "LiveContainer LinkPass版 (LCSign)",
+ "identifier": "livecontainer.linkpass.lcsign",
+ "subtitle": "LinkPass888 的 LiveContainer 分支",
+ "description": "LinkPass888/LiveContainer 分支的 LCSign 源，IPA 直连 GitHub Releases，全部 lock=0。",
+ "message": "全部免费、无解锁（lock=0）。",
+ "iconURL": "https://avatars.githubusercontent.com/LinkPass888",
+ "sourceicon": "https://avatars.githubusercontent.com/LinkPass888",
+ "website": "https://github.com/LinkPass888/LiveContainer",
+ "tintColor": "007AFF",
+ "unlockURL": "",
+ "payURL": "",
+ "apps": [
+  {
+   "name": "LiveContainer (LinkPass版)",
+   "bundleIdentifier": "com.kdt.livecontainer",
+   "bundleID": "com.kdt.livecontainer",
+   "developerName": "LinkPass888",
+   "subtitle": "LiveContainer 分支版",
+   "localizedDescription": "LiveContainer 官方的 LinkPass888 分支版，在容器里免安装运行 iOS App。",
+   "iconURL": "https://avatars.githubusercontent.com/LinkPass888",
+   "icon": "https://avatars.githubusercontent.com/LinkPass888",
+   "tintColor": "007AFF",
+   "category": "utilities",
+   "version": "3.8.15",
+   "versionDate": "2026-12-15T10:03:02Z",
+   "versionDescription": "修复悬浮返回按钮 overlay 吞掉 guest 应用点击的问题。提供独立版与 +SideStore 整合版，未签名。软件内部版本号为 3.8.15。",
+   "downloadURL": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.1/LiveContainer.ipa",
+   "down": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.1/LiveContainer.ipa",
+   "size": 3531691,
+   "minOSVersion": "15.0",
+   "type": 0,
+   "lock": "0",
+   "isLanZouCloud": "0",
+   "versions": [
+    {
+     "version": "3.8.15",
+     "date": "2026-12-15T10:03:02Z",
+     "downloadURL": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.1/LiveContainer.ipa",
+     "size": 3531691,
+     "localizedDescription": "修复悬浮返回按钮 overlay 吞掉 guest 应用点击的问题。提供独立版与 +SideStore 整合版，未签名。软件内部版本号为 3.8.15。",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "1.0.0",
+     "date": "2026-12-15T07:47:57Z",
+     "downloadURL": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.0/LiveContainer.ipa",
+     "size": 3531225,
+     "localizedDescription": "基于 LiveContainer nightly 的重新设计版。\n\n- 主页主屏幕式网格，长按图标菜单，自由摆放\n- 自定义背景（深/浅分别设置），图标跟随系统深浅\n- 软件源：按源分组/平铺/可更新三分类，应用详情页，GitHub 仓库源，图标缓存\n- 下载改为图标进度样式\n- 模块可从 IPA 与已安装应用提取\n- 内置悬浮返回按钮，设置在软件设置里\n- 设置重新分类\n\n提供独立版与 +SideStore 整合版，未签名。软件内部版本号为 3.8.15。",
+     "minOSVersion": "15.0"
+    }
+   ]
+  },
+  {
+   "name": "LiveContainer+SideStore (LinkPass版)",
+   "bundleIdentifier": "com.kdt.livecontainer",
+   "bundleID": "com.kdt.livecontainer",
+   "developerName": "LinkPass888",
+   "subtitle": "LiveContainer 分支版",
+   "localizedDescription": "LiveContainer 官方的 LinkPass888 分支版，内置 SideStore 版。",
+   "iconURL": "https://avatars.githubusercontent.com/LinkPass888",
+   "icon": "https://avatars.githubusercontent.com/LinkPass888",
+   "tintColor": "007AFF",
+   "category": "utilities",
+   "version": "3.8.15",
+   "versionDate": "2026-12-15T10:03:02Z",
+   "versionDescription": "修复悬浮返回按钮 overlay 吞掉 guest 应用点击的问题。提供独立版与 +SideStore 整合版，未签名。软件内部版本号为 3.8.15。",
+   "downloadURL": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.1/LiveContainer%2BSideStore.ipa",
+   "down": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.1/LiveContainer%2BSideStore.ipa",
+   "size": 22487924,
+   "minOSVersion": "15.0",
+   "type": 0,
+   "lock": "0",
+   "isLanZouCloud": "0",
+   "versions": [
+    {
+     "version": "3.8.15",
+     "date": "2026-12-15T10:03:02Z",
+     "downloadURL": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.1/LiveContainer%2BSideStore.ipa",
+     "size": 22487924,
+     "localizedDescription": "修复悬浮返回按钮 overlay 吞掉 guest 应用点击的问题。提供独立版与 +SideStore 整合版，未签名。软件内部版本号为 3.8.15。",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "1.0.0",
+     "date": "2026-12-15T07:47:57Z",
+     "downloadURL": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.0/LiveContainer%2BSideStore.ipa",
+     "size": 22487462,
+     "localizedDescription": "基于 LiveContainer nightly 的重新设计版。\n\n- 主页主屏幕式网格，长按图标菜单，自由摆放\n- 自定义背景（深/浅分别设置），图标跟随系统深浅\n- 软件源：按源分组/平铺/可更新三分类，应用详情页，GitHub 仓库源，图标缓存\n- 下载改为图标进度样式\n- 模块可从 IPA 与已安装应用提取\n- 内置悬浮返回按钮，设置在软件设置里\n- 设置重新分类\n\n提供独立版与 +SideStore 整合版，未签名。软件内部版本号为 3.8.15。",
+     "minOSVersion": "15.0"
+    }
+   ]
+  }
+ ]
+}
