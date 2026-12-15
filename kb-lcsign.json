@@ -88,11 +88,11 @@
    "tintColor": "6E5CE6",
    "category": "games",
    "version": "3.4.0",
-   "versionDate": "2026-12-08T07:03:23Z",
+   "versionDate": "2026-12-14T07:03:29Z",
    "versionDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
    "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
    "down": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-   "size": 793567441,
+   "size": 792996527,
    "minOSVersion": "17.0",
    "type": 0,
    "lock": "0",
@@ -100,8 +100,8 @@
    "versions": [
     {
      "version": "3.4.0",
-     "date": "2026-12-08T07:03:23Z",
-     "size": 793567441,
+     "date": "2026-12-14T07:03:29Z",
+     "size": 792996527,
      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
      "localizedDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
      "minOSVersion": "17.0"
@@ -352,11 +352,11 @@
    "tintColor": "AF52DE",
    "category": "utilities",
    "version": "3.8.15",
-   "versionDate": "2026-12-05T05:58:10Z",
+   "versionDate": "2026-12-14T02:54:47Z",
    "versionDescription": "LiveContainer upstream release nightly; embedded app version 3.8.15. Requires iOS 15.0 or later.",
    "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
    "down": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-   "size": 3073442,
+   "size": 3074007,
    "minOSVersion": "15.0",
    "type": 0,
    "lock": "0",
@@ -364,8 +364,8 @@
    "versions": [
     {
      "version": "3.8.15",
-     "date": "2026-12-05T05:58:10Z",
-     "size": 3073442,
+     "date": "2026-12-14T02:54:47Z",
+     "size": 3074007,
      "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
      "localizedDescription": "LiveContainer upstream release nightly; embedded app version 3.8.15. Requires iOS 15.0 or later.",
      "minOSVersion": "15.0"
@@ -871,23 +871,31 @@
    "icon": "https://github.com/mrdrvt99.png",
    "tintColor": "FF0000",
    "category": "entertainment",
-   "version": "21.49.5",
-   "versionDate": "2026-12-07T09:28:54Z",
-   "versionDescription": "YouProEXTRA / YouTubePlus ytl-ipa8 on YouTube 21.49.5. Requires iOS 17.0 or later.",
-   "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa8/YouTubePlus_21.49.5_6.0.1.ipa",
-   "down": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa8/YouTubePlus_21.49.5_6.0.1.ipa",
-   "size": 156325581,
-   "minOSVersion": "17.0",
+   "version": "21.33.6",
+   "versionDate": "2026-12-02T20:51:54Z",
+   "versionDescription": "YouProEXTRA / YouTubePlus ytl-ipa6 on YouTube 21.33.6. Requires iOS 16.0 or later.",
+   "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa6/YouTubePlus_21.33.6_6.0.1.ipa",
+   "down": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa6/YouTubePlus_21.33.6_6.0.1.ipa",
+   "size": 145365676,
+   "minOSVersion": "16.0",
    "type": 0,
    "lock": "0",
    "isLanZouCloud": "0",
    "versions": [
     {
-     "version": "21.49.5",
-     "date": "2026-12-07T09:28:54Z",
-     "size": 156325581,
-     "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa8/YouTubePlus_21.49.5_6.0.1.ipa",
-     "localizedDescription": "YouProEXTRA / YouTubePlus ytl-ipa8 on YouTube 21.49.5. Requires iOS 17.0 or later.",
+     "version": "21.33.6",
+     "date": "2026-12-02T20:51:54Z",
+     "size": 145365676,
+     "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa6/YouTubePlus_21.33.6_6.0.1.ipa",
+     "localizedDescription": "YouProEXTRA / YouTubePlus ytl-ipa6 on YouTube 21.33.6. Requires iOS 16.0 or later.",
+     "minOSVersion": "16.0"
+    },
+    {
+     "version": "1.2.2",
+     "date": "2026-12-13T21:15:42Z",
+     "size": 146182910,
+     "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.2/YTKACE_1.2.2_YouTube_21.50.4.ipa",
+     "localizedDescription": "YTKACE v1.2.2 on YouTube 21.50.4. Requires iOS 17.0 or later.",
      "minOSVersion": "17.0"
     },
     {
@@ -896,6 +904,14 @@
      "size": 145153499,
      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.1/YTKACE_1.2.1_YouTube_21.49.5.ipa",
      "localizedDescription": "YTKACE v1.2.1 on YouTube 21.49.5. Requires iOS 17.0 or later.",
+     "minOSVersion": "17.0"
+    },
+    {
+     "version": "21.49.5",
+     "date": "2026-12-07T09:28:54Z",
+     "size": 156325581,
+     "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa8/YouTubePlus_21.49.5_6.0.1.ipa",
+     "localizedDescription": "YouProEXTRA / YouTubePlus ytl-ipa8 on YouTube 21.49.5. Requires iOS 17.0 or later.",
      "minOSVersion": "17.0"
     },
     {
@@ -920,15 +936,6 @@
      "size": 143520669,
      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.0/YTKACE_1.2.0_YouTube_21.47.6.ipa",
      "localizedDescription": "YTKACE v1.2.0 on YouTube 21.47.6. Requires iOS 17.0 or later.",
-     "minOSVersion": "17.0"
-    },
-    {
-     "version": "21.42.4",
-     "buildVersion": "21.42.4",
-     "date": "2026-10-25T17:33:06Z",
-     "size": 138006169,
-     "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.1.4/YTKACE_1.1.4_YouTube_21.42.4.ipa",
-     "localizedDescription": "YTKACE 1.1.4 on YouTube 21.42.4. Requires iOS 17 or later.",
      "minOSVersion": "17.0"
     }
    ]
@@ -1225,11 +1232,11 @@
    "tintColor": "9146FF",
    "category": "entertainment",
    "version": "32.4",
-   "versionDate": "2026-12-13T05:09:28Z",
-   "versionDescription": "TwitchAdBlock fork v32.4-0.1.33; bundled Twitch 32.4. No-plugins IPA. Requires iOS 16.4 or later.",
-   "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.33/tv.twitch-32.4-TwitchAdBlock-0.1.33-no-plugins.ipa",
-   "down": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.33/tv.twitch-32.4-TwitchAdBlock-0.1.33-no-plugins.ipa",
-   "size": 188683339,
+   "versionDate": "2026-12-14T15:18:49Z",
+   "versionDescription": "TwitchAdBlock fork v32.4-0.1.34; bundled Twitch 32.4. No-plugins IPA. Requires iOS 16.4 or later.",
+   "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.34/tv.twitch-32.4-TwitchAdBlock-0.1.34-no-plugins.ipa",
+   "down": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.34/tv.twitch-32.4-TwitchAdBlock-0.1.34-no-plugins.ipa",
+   "size": 188704441,
    "minOSVersion": "16.4",
    "type": 0,
    "lock": "0",
@@ -1237,10 +1244,10 @@
    "versions": [
     {
      "version": "32.4",
-     "date": "2026-12-13T05:09:28Z",
-     "size": 188683339,
-     "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.33/tv.twitch-32.4-TwitchAdBlock-0.1.33-no-plugins.ipa",
-     "localizedDescription": "TwitchAdBlock fork v32.4-0.1.33; bundled Twitch 32.4. No-plugins IPA. Requires iOS 16.4 or later.",
+     "date": "2026-12-14T15:18:49Z",
+     "size": 188704441,
+     "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.34/tv.twitch-32.4-TwitchAdBlock-0.1.34-no-plugins.ipa",
+     "localizedDescription": "TwitchAdBlock fork v32.4-0.1.34; bundled Twitch 32.4. No-plugins IPA. Requires iOS 16.4 or later.",
      "minOSVersion": "16.4"
     },
     {
@@ -1345,11 +1352,11 @@
    "tintColor": "4455AA",
    "category": "entertainment",
    "version": "1.0.0",
-   "versionDate": "2026-12-05T15:36:24Z",
-   "versionDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.9 (embedded app version 1.0.0). Requires iOS 13.0 or later.",
-   "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-ios-unsigned.ipa",
-   "down": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-ios-unsigned.ipa",
-   "size": 15530502,
+   "versionDate": "2026-12-14T02:23:11Z",
+   "versionDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.10 (embedded app version 1.0.0). Requires iOS 13.0 or later.",
+   "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-ios-unsigned.ipa",
+   "down": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-ios-unsigned.ipa",
+   "size": 15612406,
    "minOSVersion": "13.0",
    "type": 0,
    "lock": "0",
@@ -1357,10 +1364,10 @@
    "versions": [
     {
      "version": "1.0.0",
-     "date": "2026-12-05T15:36:24Z",
-     "size": 15530502,
-     "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-ios-unsigned.ipa",
-     "localizedDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.9 (embedded app version 1.0.0). Requires iOS 13.0 or later.",
+     "date": "2026-12-14T02:23:11Z",
+     "size": 15612406,
+     "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-ios-unsigned.ipa",
+     "localizedDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.10 (embedded app version 1.0.0). Requires iOS 13.0 or later.",
      "minOSVersion": "13.0"
     }
    ]
@@ -1648,17 +1655,25 @@
    "icon": "https://github.com/breeze-project-org.png",
    "tintColor": "FF9F0A",
    "category": "books",
-   "version": "3.1.3",
-   "versionDate": "2026-12-06T05:42:29Z",
-   "versionDescription": "Breeze upstream release v3.1.3; embedded app version 3.1.3. Requires iOS 15.0 or later.",
-   "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-iOS-v3.1.3.ipa",
-   "down": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-iOS-v3.1.3.ipa",
-   "size": 28853719,
+   "version": "3.1.4",
+   "versionDate": "2026-12-14T03:13:46Z",
+   "versionDescription": "Breeze upstream release v3.1.4; embedded app version 3.1.4. Requires iOS 15.0 or later.",
+   "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa",
+   "down": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa",
+   "size": 29177806,
    "minOSVersion": "15.0",
    "type": 0,
    "lock": "0",
    "isLanZouCloud": "0",
    "versions": [
+    {
+     "version": "3.1.4",
+     "date": "2026-12-14T03:13:46Z",
+     "size": 29177806,
+     "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa",
+     "localizedDescription": "Breeze upstream release v3.1.4; embedded app version 3.1.4. Requires iOS 15.0 or later.",
+     "minOSVersion": "15.0"
+    },
     {
      "version": "3.1.3",
      "date": "2026-12-06T05:42:29Z",
@@ -1872,17 +1887,33 @@
    "icon": "https://github.com/jhaizhou-ops.png",
    "tintColor": "4455AA",
    "category": "games",
-   "version": "0.8.1",
-   "versionDate": "2026-12-13T12:15:39Z",
-   "versionDescription": "Automatically tracked IPA from jhaizhou-ops/S2Arm, upstream release v0.8.1 (embedded app version 0.8.1). Requires iOS 18.0 or later.",
-   "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.1/S2Arm.ipa",
-   "down": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.1/S2Arm.ipa",
-   "size": 75449277,
+   "version": "0.8.3",
+   "versionDate": "2026-12-14T04:29:05Z",
+   "versionDescription": "Automatically tracked IPA from jhaizhou-ops/S2Arm, upstream release v0.8.3 (embedded app version 0.8.3). Requires iOS 18.0 or later.",
+   "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.3/S2Arm.ipa",
+   "down": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.3/S2Arm.ipa",
+   "size": 75903170,
    "minOSVersion": "18.0",
    "type": 0,
    "lock": "0",
    "isLanZouCloud": "0",
    "versions": [
+    {
+     "version": "0.8.3",
+     "date": "2026-12-14T04:29:05Z",
+     "size": 75903170,
+     "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.3/S2Arm.ipa",
+     "localizedDescription": "Automatically tracked IPA from jhaizhou-ops/S2Arm, upstream release v0.8.3 (embedded app version 0.8.3). Requires iOS 18.0 or later.",
+     "minOSVersion": "18.0"
+    },
+    {
+     "version": "0.8.2",
+     "date": "2026-12-13T23:36:37Z",
+     "size": 75901048,
+     "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.2/S2Arm.ipa",
+     "localizedDescription": "Automatically tracked IPA from jhaizhou-ops/S2Arm, upstream release v0.8.2 (embedded app version 0.8.2). Requires iOS 18.0 or later.",
+     "minOSVersion": "18.0"
+    },
     {
      "version": "0.8.1",
      "date": "2026-12-13T12:15:39Z",
