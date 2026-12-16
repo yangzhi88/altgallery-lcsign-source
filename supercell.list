@@ -53,3 +53,5 @@ IP-CIDR,52.13.42.120/32,no-resolve
 IP-CIDR,52.50.131.212/32,no-resolve
 IP-CIDR,54.207.168.84/32,no-resolve
 IP-CIDR,54.248.64.192/32,no-resolve
+# 游戏对局连接（Supercell 全系 9339 端口，IP 直连时靠端口兜底）
+DEST-PORT,9339
