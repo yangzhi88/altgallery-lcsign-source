@@ -1,0 +1,9 @@
+# BiliBili 东南亚（国际版 bilibili.tv，策略写在配置的 RULE-SET 行）
+DOMAIN-SUFFIX,bilibili.tv
+DOMAIN-SUFFIX,biliintl.com
+DOMAIN-SUFFIX,biliintl.co
+DOMAIN-SUFFIX,bstarstatic.com
+DOMAIN,p-bstarstatic.akamaized.net
+DOMAIN,upos-bstar-mirrorakam.akamaized.net
+DOMAIN,upos-bstar1-mirrorakam.akamaized.net
+DOMAIN,apm-misaka.biliapi.net
