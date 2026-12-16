@@ -1,0 +1,10 @@
+# 补充播放源（2026-12-17 从最近请求实测，均为现有规则集未覆盖的域名；策略写在配置 RULE-SET 行，走 Proxy 组）
+# 91crdjai.com 被 anti-AD 误拦，本规则集须排在 anti-AD 之前
+DOMAIN-SUFFIX,memojav.org
+DOMAIN-SUFFIX,javday.app
+DOMAIN-SUFFIX,javday.homes
+DOMAIN-SUFFIX,getav.net
+DOMAIN-SUFFIX,javmove.com
+DOMAIN-SUFFIX,supjav.blog
+DOMAIN-SUFFIX,kanav.ad
+DOMAIN-SUFFIX,91crdjai.com
