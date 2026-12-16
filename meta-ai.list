@@ -1,0 +1,20 @@
+# Meta AI / Muse（yfamilys MetaAI 13条 + Muse登录/接口域名补全，策略写在配置 RULE-SET 行，建议美区节点）
+DOMAIN,ai.developer.meta.com
+DOMAIN,developer.meta.com
+DOMAIN,llama.developer.meta.com
+DOMAIN-SUFFIX,ai.meta.com
+DOMAIN-SUFFIX,aidemos.meta.com
+DOMAIN-SUFFIX,atmeta.com
+DOMAIN-SUFFIX,llama.com
+DOMAIN-SUFFIX,llamameta.net
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,vibes.ai
+DOMAIN,auth.meta.com
+DOMAIN,accountscenter.meta.com
+DOMAIN,meta.graph.meta.com
+DOMAIN,edge-metaclaw-http.c10r.facebook.com
+DOMAIN,shortwave.facebook.com
+DOMAIN,node.hatch.one
