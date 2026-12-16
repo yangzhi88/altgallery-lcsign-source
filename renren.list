@@ -1,0 +1,8 @@
+# 人人视频（原人人美剧）（策略写在配置的 RULE-SET 行，建议 DIRECT）
+DOMAIN-SUFFIX,rrsp.com.cn
+DOMAIN-SUFFIX,rrsp-webpage.com.cn
+DOMAIN-SUFFIX,rrmj.tv
+DOMAIN-SUFFIX,rrmj.plus
+DOMAIN-SUFFIX,rrmj.pro
+DOMAIN-SUFFIX,yichengwlkj.com
+DOMAIN-SUFFIX,1818app.net
