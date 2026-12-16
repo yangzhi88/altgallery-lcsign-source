@@ -1,0 +1,18 @@
+#!name=Telegram 外链跳转 Swiftgram
+#!desc=点击 t.me 等 Telegram 外链时直接跳转 Swiftgram 客户端打开（纯 URL 重写，无脚本依赖）。使用前请删除/禁用旧的失效同类模块，避免冲突。
+#!openUrl=https://apps.apple.com/app/id6471879502
+
+[URL Rewrite]
+^https?:\/\/(?:t\.me|telegram\.me|telegram\.dog)\/proxy\?(.+)$ sg://proxy?$1 302
+^https?:\/\/(?:t\.me|telegram\.me|telegram\.dog)\/socks\?(.+)$ sg://socks?$1 302
+^https?:\/\/(?:t\.me|telegram\.me|telegram\.dog)\/joinchat\/([A-Za-z0-9_-]+)\/?(?:\?.*)?$ sg://join?invite=$1 302
+^https?:\/\/(?:t\.me|telegram\.me|telegram\.dog)\/\+([A-Za-z0-9_-]+)\/?(?:\?.*)?$ sg://join?invite=$1 302
+^https?:\/\/(?:t\.me|telegram\.me|telegram\.dog)\/c\/(\d+)\/(\d+)\/?(?:\?.*)?$ sg://privatepost?channel=$1&post=$2 302
+^https?:\/\/(?:t\.me|telegram\.me|telegram\.dog)\/s\/([A-Za-z0-9_]+)\/(\d+)\/?(?:\?.*)?$ sg://resolve?domain=$1&post=$2 302
+^https?:\/\/(?:t\.me|telegram\.me|telegram\.dog)\/s\/([A-Za-z0-9_]+)\/?(?:\?.*)?$ sg://resolve?domain=$1 302
+^https?:\/\/(?:t\.me|telegram\.me|telegram\.dog)\/([A-Za-z0-9_]+)\/(\d+)\/?(?:\?(.+))?$ sg://resolve?domain=$1&post=$2 302
+^https?:\/\/(?:t\.me|telegram\.me|telegram\.dog)\/([A-Za-z0-9_]+)\?(.+)$ sg://resolve?domain=$1&$2 302
+^https?:\/\/(?:t\.me|telegram\.me|telegram\.dog)\/([A-Za-z0-9_]+)\/?$ sg://resolve?domain=$1 302
+
+[MITM]
+hostname = %APPEND% t.me, telegram.me, telegram.dog
