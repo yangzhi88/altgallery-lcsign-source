@@ -1,0 +1,5 @@
+# SOOP（原 AfreecaTV）韩国直播（策略写在配置的 RULE-SET 行，建议韩国节点组）
+DOMAIN-SUFFIX,sooplive.com
+DOMAIN-SUFFIX,sooplive.co.kr
+DOMAIN-SUFFIX,afreecatv.com
+DOMAIN-SUFFIX,afreecatv.co.kr
