@@ -1,0 +1,55 @@
+# Supercell 全家桶（策略写在配置的 RULE-SET 行）
+# 皇室战争 Clash Royale
+DOMAIN-SUFFIX,clashroyaleapp.com
+DOMAIN-SUFFIX,clashroyale.com
+# 部落冲突 Clash of Clans
+DOMAIN-SUFFIX,clashofclans.com
+DOMAIN-SUFFIX,clash.com
+# 荒野乱斗 Brawl Stars
+DOMAIN-SUFFIX,brawlstarsgame.com
+DOMAIN-SUFFIX,brawlstars.com
+# 卡通农场 Hay Day
+DOMAIN-SUFFIX,haydaygame.com
+DOMAIN-SUFFIX,hayday.com
+# 海岛奇兵 Boom Beach
+DOMAIN-SUFFIX,boombeach.com
+# 爆裂小队 Squad Busters
+DOMAIN-SUFFIX,squadbusters.com
+# mo.co
+DOMAIN-SUFFIX,mocogame.com
+DOMAIN-SUFFIX,mo.co
+# Clash Mini（已停服，保留无害）
+DOMAIN-SUFFIX,clashmini.com
+# Supercell ID / 商店 / 官网 / 客服
+DOMAIN-SUFFIX,supercell.com
+DOMAIN-SUFFIX,supercellid.com
+DOMAIN-SUFFIX,supercellstore.com
+DOMAIN-SUFFIX,supercellcreators.com
+DOMAIN-SUFFIX,supercellgames.com
+DOMAIN-SUFFIX,supercell.net
+DOMAIN-SUFFIX,supr.cl
+DOMAIN,supercell.helpshift.com
+DOMAIN,supercell.zendesk.com
+# 游戏服务器 IP（blackmatrix7 Supercell 规则集收录）
+IP-CIDR,13.210.25.233/32,no-resolve
+IP-CIDR,13.212.170.102/32,no-resolve
+IP-CIDR,13.212.171.212/32,no-resolve
+IP-CIDR,15.161.130.86/32,no-resolve
+IP-CIDR,15.254.1.17/32,no-resolve
+IP-CIDR,162.62.33.45/32,no-resolve
+IP-CIDR,162.62.33.70/32,no-resolve
+IP-CIDR,162.62.34.10/32,no-resolve
+IP-CIDR,18.141.176.65/32,no-resolve
+IP-CIDR,18.156.137.147/32,no-resolve
+IP-CIDR,18.231.148.103/32,no-resolve
+IP-CIDR,3.1.80.68/32,no-resolve
+IP-CIDR,3.25.190.152/32,no-resolve
+IP-CIDR,3.82.147.36/32,no-resolve
+IP-CIDR,34.220.160.16/32,no-resolve
+IP-CIDR,35.154.64.7/32,no-resolve
+IP-CIDR,35.72.32.125/32,no-resolve
+IP-CIDR,52.13.150.128/32,no-resolve
+IP-CIDR,52.13.42.120/32,no-resolve
+IP-CIDR,52.50.131.212/32,no-resolve
+IP-CIDR,54.207.168.84/32,no-resolve
+IP-CIDR,54.248.64.192/32,no-resolve
