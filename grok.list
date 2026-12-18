@@ -1,0 +1,4 @@
+# Grok 分流（策略写在配置 RULE-SET 行，建议美国节点组）
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,x.ai
+DOMAIN-SUFFIX,grokipedia.com
