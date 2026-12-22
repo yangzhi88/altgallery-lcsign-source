@@ -1,8 +1,8 @@
 {
  "name": "KB GitHub开源集合 (LCSign版)",
- "identifier": "kb.lcsign.converted",
- "subtitle": "52 direct GitHub Release IPAs — emulators, tweaked apps and dev tools, auto-updated",
- "description": "SideStore/AltStore source with 52 direct upstream GitHub Release IPAs. Emulators, open-source apps, modified clients and developer tools — every package links to its original GitHub release, with no repacks. Alpha, beta and nightly builds are labelled previews. All listings are checked by a scheduled updater. Add via SideStore: Settings > Sources > Add Source > https://kb01111.github.io/Sideload-Sources/source.json Converted: latest version flattened to top level for LCSign/ESign/QuanNengQian parsers; all lock=0.",
+ "identifier": "kb01111.lcsign.converted",
+ "subtitle": "54 direct GitHub Release IPAs — emulators, tweaked apps and dev tools, auto-updated",
+ "description": "SideStore/AltStore source with 54 direct upstream GitHub Release IPAs. Emulators, open-source apps, modified clients and developer tools — every package links to its original GitHub release, with no repacks. Alpha, beta and nightly builds are labelled previews. All listings are checked by a scheduled updater. Add via SideStore: Settings > Sources > Add Source > https://kb01111.github.io/Sideload-Sources/source.json Converted: latest version flattened to top level for LCSign/ESign/QuanNengQian parsers; all lock=0.",
  "message": "转换版：全部免费、无解锁（lock=0），IPA 直连原下载地址。",
  "iconURL": "https://github.com/KB01111.png",
  "sourceicon": "https://github.com/KB01111.png",
@@ -88,11 +88,11 @@
    "tintColor": "6E5CE6",
    "category": "games",
    "version": "3.4.0",
-   "versionDate": "2026-12-14T07:03:29Z",
+   "versionDate": "2026-12-21T11:07:12Z",
    "versionDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
    "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
    "down": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-   "size": 792996527,
+   "size": 826952675,
    "minOSVersion": "17.0",
    "type": 0,
    "lock": "0",
@@ -100,8 +100,8 @@
    "versions": [
     {
      "version": "3.4.0",
-     "date": "2026-12-14T07:03:29Z",
-     "size": 792996527,
+     "date": "2026-12-21T11:07:12Z",
+     "size": 826952675,
      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
      "localizedDescription": "Provenance Alpha upstream release alpha; embedded app version 3.4.0. Requires iOS 17.0 or later.",
      "minOSVersion": "17.0"
@@ -199,17 +199,25 @@
    "icon": "https://github.com/hrydgard.png",
    "tintColor": "1ABC9C",
    "category": "games",
-   "version": "20000.0.0",
-   "versionDate": "2026-12-09T14:05:46Z",
-   "versionDescription": "PPSSPP upstream release v2.0; embedded app version 20000.0.0. Requires iOS 15.0 or later.",
-   "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0/PPSSPP-iOS-v2.0.ipa",
-   "down": "https://github.com/hrydgard/ppsspp/releases/download/v2.0/PPSSPP-iOS-v2.0.ipa",
-   "size": 20422762,
+   "version": "20000.1.0",
+   "versionDate": "2026-12-16T21:12:14Z",
+   "versionDescription": "PPSSPP upstream release v2.0.1; embedded app version 20000.1.0. Requires iOS 15.0 or later.",
+   "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
+   "down": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
+   "size": 20507061,
    "minOSVersion": "15.0",
    "type": 0,
    "lock": "0",
    "isLanZouCloud": "0",
    "versions": [
+    {
+     "version": "20000.1.0",
+     "date": "2026-12-16T21:12:14Z",
+     "size": 20507061,
+     "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
+     "localizedDescription": "PPSSPP upstream release v2.0.1; embedded app version 20000.1.0. Requires iOS 15.0 or later.",
+     "minOSVersion": "15.0"
+    },
     {
      "version": "20000.0.0",
      "date": "2026-12-09T14:05:46Z",
@@ -351,17 +359,25 @@
    "icon": "https://github.com/LiveContainer.png",
    "tintColor": "AF52DE",
    "category": "utilities",
-   "version": "3.8.15",
-   "versionDate": "2026-12-14T02:54:47Z",
-   "versionDescription": "LiveContainer upstream release nightly; embedded app version 3.8.15. Requires iOS 15.0 or later.",
+   "version": "3.8.16",
+   "versionDate": "2026-12-18T16:08:59Z",
+   "versionDescription": "LiveContainer upstream release nightly; embedded app version 3.8.16. Requires iOS 15.0 or later.",
    "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
    "down": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-   "size": 3074007,
+   "size": 3073366,
    "minOSVersion": "15.0",
    "type": 0,
    "lock": "0",
    "isLanZouCloud": "0",
    "versions": [
+    {
+     "version": "3.8.16",
+     "date": "2026-12-18T16:08:59Z",
+     "size": 3073366,
+     "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
+     "localizedDescription": "LiveContainer upstream release nightly; embedded app version 3.8.16. Requires iOS 15.0 or later.",
+     "minOSVersion": "15.0"
+    },
     {
      "version": "3.8.15",
      "date": "2026-12-14T02:54:47Z",
@@ -463,17 +479,25 @@
    "icon": "https://github.com/StiKDebug.png",
    "tintColor": "FF2D55",
    "category": "developer",
-   "version": "3.3.0",
-   "versionDate": "2026-12-10T01:28:35Z",
-   "versionDescription": "StikDebug upstream release 3.3.0; embedded app version 3.3.0. Requires iOS 17.4 or later.",
-   "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
-   "down": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
-   "size": 17353262,
+   "version": "3.4.0",
+   "versionDate": "2026-12-16T06:09:21Z",
+   "versionDescription": "StikDebug upstream release 3.4.0; embedded app version 3.4.0. Requires iOS 17.4 or later.",
+   "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+   "down": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+   "size": 17399661,
    "minOSVersion": "17.4",
    "type": 0,
    "lock": "0",
    "isLanZouCloud": "0",
    "versions": [
+    {
+     "version": "3.4.0",
+     "date": "2026-12-16T06:09:21Z",
+     "size": 17399661,
+     "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+     "localizedDescription": "StikDebug upstream release 3.4.0; embedded app version 3.4.0. Requires iOS 17.4 or later.",
+     "minOSVersion": "17.4"
+    },
     {
      "version": "3.3.0",
      "date": "2026-12-10T01:28:35Z",
@@ -623,23 +647,23 @@
    "icon": "https://github.com/BandarHL.png",
    "tintColor": "1DA1F2",
    "category": "social",
-   "version": "7.4.2",
-   "versionDate": "2026-12-10T22:04:15Z",
-   "versionDescription": "NeoFreeBird v7.4.2 modified X/Twitter build; embedded app version 12.51. Requires iOS 15.4 or later.",
-   "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.2/NeoFreeBird-sideloaded-X_7.4.2_12.51.ipa",
-   "down": "https://github.com/NeoFreeBird/app/releases/download/v7.4.2/NeoFreeBird-sideloaded-X_7.4.2_12.51.ipa",
-   "size": 268423146,
+   "version": "6.12.0",
+   "versionDate": "2026-12-17T18:54:31Z",
+   "versionDescription": "NeoFreeBird v6.12.0 modified X/Twitter build; embedded app version 12.53. Requires iOS 15.4 or later.",
+   "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.12.0/NeoFreeBird-sideloaded-X_6.12.0_12.53.ipa",
+   "down": "https://github.com/NeoFreeBird/app/releases/download/v6.12.0/NeoFreeBird-sideloaded-X_6.12.0_12.53.ipa",
+   "size": 280242192,
    "minOSVersion": "15.4",
    "type": 0,
    "lock": "0",
    "isLanZouCloud": "0",
    "versions": [
     {
-     "version": "7.4.2",
-     "date": "2026-12-10T22:04:15Z",
-     "size": 268423146,
-     "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.2/NeoFreeBird-sideloaded-X_7.4.2_12.51.ipa",
-     "localizedDescription": "NeoFreeBird v7.4.2 modified X/Twitter build; embedded app version 12.51. Requires iOS 15.4 or later.",
+     "version": "6.12.0",
+     "date": "2026-12-17T18:54:31Z",
+     "size": 280242192,
+     "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.12.0/NeoFreeBird-sideloaded-X_6.12.0_12.53.ipa",
+     "localizedDescription": "NeoFreeBird v6.12.0 modified X/Twitter build; embedded app version 12.53. Requires iOS 15.4 or later.",
      "minOSVersion": "15.4"
     },
     {
@@ -871,24 +895,40 @@
    "icon": "https://github.com/mrdrvt99.png",
    "tintColor": "FF0000",
    "category": "entertainment",
-   "version": "21.33.6",
-   "versionDate": "2026-12-02T20:51:54Z",
-   "versionDescription": "YouProEXTRA / YouTubePlus ytl-ipa6 on YouTube 21.33.6. Requires iOS 16.0 or later.",
-   "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa6/YouTubePlus_21.33.6_6.0.1.ipa",
-   "down": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa6/YouTubePlus_21.33.6_6.0.1.ipa",
-   "size": 145365676,
-   "minOSVersion": "16.0",
+   "version": "21.51.1",
+   "versionDate": "2026-12-21T19:12:09Z",
+   "versionDescription": "YouProEXTRA / YouTubePlus ytl-ipa7 on YouTube 21.51.1. Requires iOS 17.0 or later.",
+   "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.51.1_6.0.3.ipa",
+   "down": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.51.1_6.0.3.ipa",
+   "size": 158453359,
+   "minOSVersion": "17.0",
    "type": 0,
    "lock": "0",
    "isLanZouCloud": "0",
    "versions": [
     {
-     "version": "21.33.6",
-     "date": "2026-12-02T20:51:54Z",
-     "size": 145365676,
-     "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa6/YouTubePlus_21.33.6_6.0.1.ipa",
-     "localizedDescription": "YouProEXTRA / YouTubePlus ytl-ipa6 on YouTube 21.33.6. Requires iOS 16.0 or later.",
-     "minOSVersion": "16.0"
+     "version": "21.51.1",
+     "date": "2026-12-21T19:12:09Z",
+     "size": 158453359,
+     "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.51.1_6.0.3.ipa",
+     "localizedDescription": "YouProEXTRA / YouTubePlus ytl-ipa7 on YouTube 21.51.1. Requires iOS 17.0 or later.",
+     "minOSVersion": "17.0"
+    },
+    {
+     "version": "1.3.0",
+     "date": "2026-12-21T20:15:04Z",
+     "size": 146933347,
+     "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.0/YTKACE_1.3.0_YouTube_21.51.1.ipa",
+     "localizedDescription": "YTKACE v1.3.0 on YouTube 21.51.1. Requires iOS 17.0 or later.",
+     "minOSVersion": "17.0"
+    },
+    {
+     "version": "21.50.4",
+     "date": "2026-12-21T14:23:55Z",
+     "size": 157838184,
+     "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.50.4_6.0.3.ipa",
+     "localizedDescription": "YouProEXTRA / YouTubePlus ytl-ipa7 on YouTube 21.50.4. Requires iOS 17.0 or later.",
+     "minOSVersion": "17.0"
     },
     {
      "version": "1.2.2",
@@ -923,20 +963,12 @@
      "minOSVersion": "15.0"
     },
     {
-     "version": "21.47.6",
-     "date": "2026-12-02T20:50:50Z",
-     "size": 154843952,
-     "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.47.6_6.0.1.ipa",
-     "localizedDescription": "YouProEXTRA / YouTubePlus ytl-ipa7 on YouTube 21.47.6. Requires iOS 17.0 or later.",
-     "minOSVersion": "17.0"
-    },
-    {
-     "version": "1.2.0",
-     "date": "2026-12-02T17:35:52Z",
-     "size": 143520669,
-     "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.0/YTKACE_1.2.0_YouTube_21.47.6.ipa",
-     "localizedDescription": "YTKACE v1.2.0 on YouTube 21.47.6. Requires iOS 17.0 or later.",
-     "minOSVersion": "17.0"
+     "version": "21.33.6",
+     "date": "2026-12-02T20:51:54Z",
+     "size": 145365676,
+     "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa6/YouTubePlus_21.33.6_6.0.1.ipa",
+     "localizedDescription": "YouProEXTRA / YouTubePlus ytl-ipa6 on YouTube 21.33.6. Requires iOS 16.0 or later.",
+     "minOSVersion": "16.0"
     }
    ]
   },
@@ -1231,23 +1263,31 @@
    "icon": "https://github.com/gunnerkidBT.png",
    "tintColor": "9146FF",
    "category": "entertainment",
-   "version": "32.4",
-   "versionDate": "2026-12-14T15:18:49Z",
-   "versionDescription": "TwitchAdBlock fork v32.4-0.1.34; bundled Twitch 32.4. No-plugins IPA. Requires iOS 16.4 or later.",
-   "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.34/tv.twitch-32.4-TwitchAdBlock-0.1.34-no-plugins.ipa",
-   "down": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.34/tv.twitch-32.4-TwitchAdBlock-0.1.34-no-plugins.ipa",
-   "size": 188704441,
+   "version": "32.5",
+   "versionDate": "2026-12-20T15:05:55Z",
+   "versionDescription": "TwitchAdBlock fork v32.5-0.1.38; bundled Twitch 32.5. No-plugins IPA. Requires iOS 16.4 or later.",
+   "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.5-0.1.38/tv.twitch-32.5-TwitchAdBlock-0.1.38-no-plugins.ipa",
+   "down": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.5-0.1.38/tv.twitch-32.5-TwitchAdBlock-0.1.38-no-plugins.ipa",
+   "size": 189386052,
    "minOSVersion": "16.4",
    "type": 0,
    "lock": "0",
    "isLanZouCloud": "0",
    "versions": [
     {
+     "version": "32.5",
+     "date": "2026-12-20T15:05:55Z",
+     "size": 189386052,
+     "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.5-0.1.38/tv.twitch-32.5-TwitchAdBlock-0.1.38-no-plugins.ipa",
+     "localizedDescription": "TwitchAdBlock fork v32.5-0.1.38; bundled Twitch 32.5. No-plugins IPA. Requires iOS 16.4 or later.",
+     "minOSVersion": "16.4"
+    },
+    {
      "version": "32.4",
-     "date": "2026-12-14T15:18:49Z",
-     "size": 188704441,
-     "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.34/tv.twitch-32.4-TwitchAdBlock-0.1.34-no-plugins.ipa",
-     "localizedDescription": "TwitchAdBlock fork v32.4-0.1.34; bundled Twitch 32.4. No-plugins IPA. Requires iOS 16.4 or later.",
+     "date": "2026-12-16T15:06:39Z",
+     "size": 188716432,
+     "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.4-0.1.35/tv.twitch-32.4-TwitchAdBlock-0.1.35-no-plugins.ipa",
+     "localizedDescription": "TwitchAdBlock fork v32.4-0.1.35; bundled Twitch 32.4. No-plugins IPA. Requires iOS 16.4 or later.",
      "minOSVersion": "16.4"
     },
     {
@@ -1256,14 +1296,6 @@
      "size": 187050211,
      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.3-0.1.31/tv.twitch-32.3-TwitchAdBlock-0.1.31-no-plugins.ipa",
      "localizedDescription": "TwitchAdBlock fork v32.3-0.1.31; bundled Twitch 32.3. No-plugins IPA. Requires iOS 16.4 or later.",
-     "minOSVersion": "16.4"
-    },
-    {
-     "version": "31.9",
-     "date": "2026-11-13T01:07:57Z",
-     "size": 184560365,
-     "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v31.9-0.1.19/tv.twitch-31.9-TwitchAdBlock-0.1.19-noplugins.ipa",
-     "localizedDescription": "TwitchAdBlock fork v31.9-0.1.19; bundled Twitch 31.9. No-plugins IPA. Filtering uses a proxy; review the upstream project and privacy implications before installing. Requires iOS 16.4 or later.",
      "minOSVersion": "16.4"
     }
    ]
@@ -1351,17 +1383,33 @@
    "icon": "https://raw.githubusercontent.com/guohuiyuan/go-music-dl/main/internal/web/templates/static/images/icon.png",
    "tintColor": "4455AA",
    "category": "entertainment",
-   "version": "1.0.0",
-   "versionDate": "2026-12-14T02:23:11Z",
-   "versionDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.10 (embedded app version 1.0.0). Requires iOS 13.0 or later.",
-   "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-ios-unsigned.ipa",
-   "down": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-ios-unsigned.ipa",
-   "size": 15612406,
+   "version": "1.1.11",
+   "versionDate": "2026-12-19T10:30:03Z",
+   "versionDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.11 (embedded app version 1.1.11). Requires iOS 13.0 or later.",
+   "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.11/music-dl-ios-unsigned.ipa",
+   "down": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.11/music-dl-ios-unsigned.ipa",
+   "size": 15677617,
    "minOSVersion": "13.0",
    "type": 0,
    "lock": "0",
    "isLanZouCloud": "0",
    "versions": [
+    {
+     "version": "1.1.11",
+     "date": "2026-12-19T10:30:03Z",
+     "size": 15677617,
+     "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.11/music-dl-ios-unsigned.ipa",
+     "localizedDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.11 (embedded app version 1.1.11). Requires iOS 13.0 or later.",
+     "minOSVersion": "13.0"
+    },
+    {
+     "version": "1.1.10",
+     "date": "2026-12-15T14:18:09Z",
+     "size": 15638047,
+     "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-ios-unsigned.ipa",
+     "localizedDescription": "Automatically tracked IPA from guohuiyuan/go-music-dl, upstream release v1.1.10 (embedded app version 1.1.10). Requires iOS 13.0 or later.",
+     "minOSVersion": "13.0"
+    },
     {
      "version": "1.0.0",
      "date": "2026-12-14T02:23:11Z",
@@ -1383,23 +1431,23 @@
    "icon": "https://github.com/InukaAsith.png",
    "tintColor": "4455AA",
    "category": "utilities",
-   "version": "3.3.4",
-   "versionDate": "2026-12-08T04:06:06Z",
-   "versionDescription": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release v3.3.4 (embedded app version 3.3.4). Requires iOS 16.0 or later.",
-   "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.4/TwinDesk.ipa",
-   "down": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.4/TwinDesk.ipa",
-   "size": 4414945,
+   "version": "3.3.5",
+   "versionDate": "2026-12-15T04:14:39Z",
+   "versionDescription": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release v3.3.5 (embedded app version 3.3.5). Requires iOS 16.0 or later.",
+   "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.5/TwinDesk.ipa",
+   "down": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.5/TwinDesk.ipa",
+   "size": 4517062,
    "minOSVersion": "16.0",
    "type": 0,
    "lock": "0",
    "isLanZouCloud": "0",
    "versions": [
     {
-     "version": "3.3.4",
-     "date": "2026-12-08T04:06:06Z",
-     "size": 4414945,
-     "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.4/TwinDesk.ipa",
-     "localizedDescription": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release v3.3.4 (embedded app version 3.3.4). Requires iOS 16.0 or later.",
+     "version": "3.3.5",
+     "date": "2026-12-15T04:14:39Z",
+     "size": 4517062,
+     "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.5/TwinDesk.ipa",
+     "localizedDescription": "Automatically tracked IPA from InukaAsith/TwinDesk, upstream release v3.3.5 (embedded app version 3.3.5). Requires iOS 16.0 or later.",
      "minOSVersion": "16.0"
     }
    ]
@@ -1575,17 +1623,25 @@
    "icon": "https://github.com/FrizzleM.png",
    "tintColor": "00C7BE",
    "category": "utilities",
-   "version": "2.5.0",
-   "versionDate": "2026-12-10T11:15:15Z",
-   "versionDescription": "SideInstaller upstream release v2.5.0; embedded app version 2.5.0. Requires iOS 17.4 or later.",
-   "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
-   "down": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
-   "size": 12088921,
+   "version": "2.6.0",
+   "versionDate": "2026-12-20T18:52:22Z",
+   "versionDescription": "SideInstaller upstream release v2.6.0; embedded app version 2.6.0. Requires iOS 17.4 or later.",
+   "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
+   "down": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
+   "size": 13030842,
    "minOSVersion": "17.4",
    "type": 0,
    "lock": "0",
    "isLanZouCloud": "0",
    "versions": [
+    {
+     "version": "2.6.0",
+     "date": "2026-12-20T18:52:22Z",
+     "size": 13030842,
+     "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
+     "localizedDescription": "SideInstaller upstream release v2.6.0; embedded app version 2.6.0. Requires iOS 17.4 or later.",
+     "minOSVersion": "17.4"
+    },
     {
      "version": "2.5.0",
      "date": "2026-12-10T11:15:15Z",
@@ -1600,14 +1656,6 @@
      "size": 12014652,
      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.2/SideInstaller.ipa",
      "localizedDescription": "SideInstaller upstream release v2.4.2; embedded app version 2.4.2. Requires iOS 17.4 or later.",
-     "minOSVersion": "17.4"
-    },
-    {
-     "version": "2.4.1",
-     "date": "2026-12-04T08:36:13Z",
-     "size": 11996821,
-     "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.1/SideInstaller.ipa",
-     "localizedDescription": "SideInstaller upstream release v2.4.1; embedded app version 2.4.1. Requires iOS 17.4 or later.",
      "minOSVersion": "17.4"
     }
    ]
@@ -1703,17 +1751,25 @@
    "icon": "https://github.com/minh-ton.png",
    "tintColor": "30D158",
    "category": "utilities",
-   "version": "0.25.0",
-   "versionDate": "2026-12-13T09:56:25Z",
-   "versionDescription": "Reynard Browser upstream release 0.25.0; embedded app version 0.25.0. Requires iOS 13.0 or later.",
-   "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.0/Reynard.ipa",
-   "down": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.0/Reynard.ipa",
-   "size": 111142431,
+   "version": "0.25.1",
+   "versionDate": "2026-12-15T15:21:21Z",
+   "versionDescription": "Reynard Browser upstream release 0.25.1; embedded app version 0.25.1. Requires iOS 13.0 or later.",
+   "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard.ipa",
+   "down": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard.ipa",
+   "size": 111138226,
    "minOSVersion": "13.0",
    "type": 0,
    "lock": "0",
    "isLanZouCloud": "0",
    "versions": [
+    {
+     "version": "0.25.1",
+     "date": "2026-12-15T15:21:21Z",
+     "size": 111138226,
+     "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard.ipa",
+     "localizedDescription": "Reynard Browser upstream release 0.25.1; embedded app version 0.25.1. Requires iOS 13.0 or later.",
+     "minOSVersion": "13.0"
+    },
     {
      "version": "0.25.0",
      "date": "2026-12-13T09:56:25Z",
@@ -1887,17 +1943,25 @@
    "icon": "https://github.com/jhaizhou-ops.png",
    "tintColor": "4455AA",
    "category": "games",
-   "version": "0.8.3",
-   "versionDate": "2026-12-14T04:29:05Z",
-   "versionDescription": "Automatically tracked IPA from jhaizhou-ops/S2Arm, upstream release v0.8.3 (embedded app version 0.8.3). Requires iOS 18.0 or later.",
-   "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.3/S2Arm.ipa",
-   "down": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.3/S2Arm.ipa",
-   "size": 75903170,
+   "version": "0.8.4",
+   "versionDate": "2026-12-21T13:40:16Z",
+   "versionDescription": "Automatically tracked IPA from jhaizhou-ops/S2Arm, upstream release v0.8.4 (embedded app version 0.8.4). Requires iOS 18.0 or later.",
+   "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.4/S2Arm.ipa",
+   "down": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.4/S2Arm.ipa",
+   "size": 76234273,
    "minOSVersion": "18.0",
    "type": 0,
    "lock": "0",
    "isLanZouCloud": "0",
    "versions": [
+    {
+     "version": "0.8.4",
+     "date": "2026-12-21T13:40:16Z",
+     "size": 76234273,
+     "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.4/S2Arm.ipa",
+     "localizedDescription": "Automatically tracked IPA from jhaizhou-ops/S2Arm, upstream release v0.8.4 (embedded app version 0.8.4). Requires iOS 18.0 or later.",
+     "minOSVersion": "18.0"
+    },
     {
      "version": "0.8.3",
      "date": "2026-12-14T04:29:05Z",
@@ -2007,17 +2071,41 @@
    "icon": "https://raw.githubusercontent.com/ahalotaibi/IPA-Watch/v1.3.1/ios/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
    "tintColor": "59A6FF",
    "category": "utilities",
-   "version": "1.3.4",
-   "versionDate": "2026-12-13T11:28:51Z",
-   "versionDescription": "IPA Watch upstream release v1.3.4; embedded app version 1.3.4. Requires iOS 16.0 or later.",
-   "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.4/IPA-Watch-1.3.4-unsigned.ipa",
-   "down": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.4/IPA-Watch-1.3.4-unsigned.ipa",
-   "size": 6591045,
+   "version": "1.3.7",
+   "versionDate": "2026-12-20T08:15:20Z",
+   "versionDescription": "IPA Watch upstream release v1.3.7; embedded app version 1.3.7. Requires iOS 16.0 or later.",
+   "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.7/IPA-Watch-1.3.7-unsigned.ipa",
+   "down": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.7/IPA-Watch-1.3.7-unsigned.ipa",
+   "size": 10948741,
    "minOSVersion": "16.0",
    "type": 0,
    "lock": "0",
    "isLanZouCloud": "0",
    "versions": [
+    {
+     "version": "1.3.7",
+     "date": "2026-12-20T08:15:20Z",
+     "size": 10948741,
+     "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.7/IPA-Watch-1.3.7-unsigned.ipa",
+     "localizedDescription": "IPA Watch upstream release v1.3.7; embedded app version 1.3.7. Requires iOS 16.0 or later.",
+     "minOSVersion": "16.0"
+    },
+    {
+     "version": "1.3.6",
+     "date": "2026-12-16T12:15:59Z",
+     "size": 6921220,
+     "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.6/IPA-Watch-1.3.6-unsigned.ipa",
+     "localizedDescription": "IPA Watch upstream release v1.3.6; embedded app version 1.3.6. Requires iOS 16.0 or later.",
+     "minOSVersion": "16.0"
+    },
+    {
+     "version": "1.3.5",
+     "date": "2026-12-15T05:57:07Z",
+     "size": 6871426,
+     "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.5/IPA-Watch-1.3.5-unsigned.ipa",
+     "localizedDescription": "IPA Watch upstream release v1.3.5; embedded app version 1.3.5. Requires iOS 16.0 or later.",
+     "minOSVersion": "16.0"
+    },
     {
      "version": "1.3.4",
      "date": "2026-12-13T11:28:51Z",
@@ -2033,6 +2121,166 @@
      "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.3/IPA-Watch-1.3.3-unsigned.ipa",
      "localizedDescription": "IPA Watch upstream release v1.3.3; embedded app version 1.3.3. Requires iOS 16.0 or later.",
      "minOSVersion": "16.0"
+    }
+   ]
+  },
+  {
+   "name": "MyDouyin",
+   "bundleIdentifier": "dev.margbug.mydouyin.ios",
+   "bundleID": "dev.margbug.mydouyin.ios",
+   "developerName": "margbug01",
+   "subtitle": "Community-maintained iOS app",
+   "localizedDescription": "A community iOS app distributed as a stable upstream IPA. GitHub discovery signal: 4946 repository stars at addition; this is not a user rating. Automatically discovered using GitHub popularity and recent-activity signals. The package is not security-audited or endorsed; review the upstream project before installing.",
+   "iconURL": "https://github.com/margbug01.png",
+   "icon": "https://github.com/margbug01.png",
+   "tintColor": "4455AA",
+   "category": "entertainment",
+   "version": "0.4.11",
+   "versionDate": "2026-12-21T18:13:14Z",
+   "versionDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.11 (embedded app version 0.4.11). Requires iOS 15.0 or later.",
+   "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.11/mydouyin-ios-0.4.11-unsigned.ipa",
+   "down": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.11/mydouyin-ios-0.4.11-unsigned.ipa",
+   "size": 17107106,
+   "minOSVersion": "15.0",
+   "type": 0,
+   "lock": "0",
+   "isLanZouCloud": "0",
+   "versions": [
+    {
+     "version": "0.4.11",
+     "date": "2026-12-21T18:13:14Z",
+     "size": 17107106,
+     "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.11/mydouyin-ios-0.4.11-unsigned.ipa",
+     "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.11 (embedded app version 0.4.11). Requires iOS 15.0 or later.",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "0.4.9",
+     "date": "2026-12-21T10:41:26Z",
+     "size": 20554617,
+     "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.9/mydouyin-ios-0.4.9-unsigned.ipa",
+     "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.9 (embedded app version 0.4.9). Requires iOS 17.0 or later.",
+     "minOSVersion": "17.0"
+    },
+    {
+     "version": "0.4.8",
+     "date": "2026-12-21T05:43:33Z",
+     "size": 19708526,
+     "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.8/mydouyin-ios-0.4.8-unsigned.ipa",
+     "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.8 (embedded app version 0.4.8). Requires iOS 17.0 or later.",
+     "minOSVersion": "17.0"
+    },
+    {
+     "version": "0.4.7",
+     "date": "2026-12-20T12:33:54Z",
+     "size": 19513768,
+     "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.7/mydouyin-ios-0.4.7-unsigned.ipa",
+     "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.7 (embedded app version 0.4.7). Requires iOS 17.0 or later.",
+     "minOSVersion": "17.0"
+    },
+    {
+     "version": "0.4.6",
+     "date": "2026-12-19T17:53:46Z",
+     "size": 19490253,
+     "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.6/mydouyin-ios-0.4.6-unsigned.ipa",
+     "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.6 (embedded app version 0.4.6). Requires iOS 17.0 or later.",
+     "minOSVersion": "17.0"
+    },
+    {
+     "version": "0.4.5",
+     "date": "2026-12-19T08:40:20Z",
+     "size": 19432956,
+     "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.5/mydouyin-ios-0.4.5-unsigned.ipa",
+     "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.5 (embedded app version 0.4.5). Requires iOS 17.0 or later.",
+     "minOSVersion": "17.0"
+    },
+    {
+     "version": "0.4.4",
+     "date": "2026-12-18T12:24:58Z",
+     "size": 19406503,
+     "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.4/mydouyin-ios-0.4.4-unsigned.ipa",
+     "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.4 (embedded app version 0.4.4). Requires iOS 17.0 or later.",
+     "minOSVersion": "17.0"
+    },
+    {
+     "version": "0.4.3",
+     "date": "2026-12-18T04:38:14Z",
+     "size": 19358342,
+     "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.3/mydouyin-ios-0.4.3-unsigned.ipa",
+     "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.3 (embedded app version 0.4.3). Requires iOS 17.0 or later.",
+     "minOSVersion": "17.0"
+    },
+    {
+     "version": "0.4.2",
+     "date": "2026-12-17T13:50:34Z",
+     "size": 19151008,
+     "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.2/mydouyin-ios-0.4.2-unsigned.ipa",
+     "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.2 (embedded app version 0.4.2). Requires iOS 17.0 or later.",
+     "minOSVersion": "17.0"
+    },
+    {
+     "version": "0.4.1",
+     "date": "2026-12-17T04:22:15Z",
+     "size": 19113654,
+     "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.1/mydouyin-ios-0.4.1-unsigned.ipa",
+     "localizedDescription": "Automatically tracked IPA from margbug01/MyDouyin, upstream release mobile-v0.4.1 (embedded app version 0.4.1). Requires iOS 17.0 or later.",
+     "minOSVersion": "17.0"
+    }
+   ]
+  },
+  {
+   "name": "DSH Go",
+   "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+   "bundleID": "io.github.ccch1mneyyy.dshgo",
+   "developerName": "ccch1mneyyy",
+   "subtitle": "Community-maintained iOS app",
+   "localizedDescription": "A community iOS app distributed as a stable upstream IPA. GitHub discovery signal: 61838 repository stars at addition; this is not a user rating. Automatically discovered using GitHub popularity and recent-activity signals. The package is not security-audited or endorsed; review the upstream project before installing.",
+   "iconURL": "https://github.com/ccch1mneyyy.png",
+   "icon": "https://github.com/ccch1mneyyy.png",
+   "tintColor": "4455AA",
+   "category": "utilities",
+   "version": "2.2.0",
+   "versionDate": "2026-12-20T14:23:25Z",
+   "versionDescription": "Automatically tracked IPA from ccch1mneyyy/dsh-Go, upstream release v2.2.0 (embedded app version 2.2.0). Requires iOS 15.0 or later.",
+   "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa",
+   "down": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa",
+   "size": 171337977,
+   "minOSVersion": "15.0",
+   "type": 0,
+   "lock": "0",
+   "isLanZouCloud": "0",
+   "versions": [
+    {
+     "version": "2.2.0",
+     "date": "2026-12-20T14:23:25Z",
+     "size": 171337977,
+     "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa",
+     "localizedDescription": "Automatically tracked IPA from ccch1mneyyy/dsh-Go, upstream release v2.2.0 (embedded app version 2.2.0). Requires iOS 15.0 or later.",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "2.1.2",
+     "date": "2026-12-19T01:00:45Z",
+     "size": 170557456,
+     "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.2/dsh-go-2.1.2-ios-unsigned.ipa",
+     "localizedDescription": "Automatically tracked IPA from ccch1mneyyy/dsh-Go, upstream release v2.1.2 (embedded app version 2.1.2). Requires iOS 15.0 or later.",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "2.1.1",
+     "date": "2026-12-18T16:02:48Z",
+     "size": 170492291,
+     "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.1/dsh-go-2.1.1-ios-unsigned.ipa",
+     "localizedDescription": "Automatically tracked IPA from ccch1mneyyy/dsh-Go, upstream release v2.1.1 (embedded app version 2.1.1). Requires iOS 15.0 or later.",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "2.1.0",
+     "date": "2026-12-17T08:08:35Z",
+     "size": 167368416,
+     "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.0/dsh-go-2.1.0-ios-unsigned.ipa",
+     "localizedDescription": "Automatically tracked IPA from ccch1mneyyy/dsh-Go, upstream release v2.1.0 (embedded app version 2.1.0). Requires iOS 15.0 or later. Automatically discovered; review upstream before installing.",
+     "minOSVersion": "15.0"
     }
    ]
   }
