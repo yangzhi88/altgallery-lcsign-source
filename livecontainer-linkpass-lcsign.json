@@ -22,31 +22,31 @@
    "icon": "https://avatars.githubusercontent.com/LinkPass888",
    "tintColor": "007AFF",
    "category": "utilities",
-   "version": "3.8.15",
-   "versionDate": "2026-12-15T10:03:02Z",
-   "versionDescription": "修复悬浮返回按钮 overlay 吞掉 guest 应用点击的问题。提供独立版与 +SideStore 整合版，未签名。软件内部版本号为 3.8.15。",
-   "downloadURL": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.1/LiveContainer.ipa",
-   "down": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.1/LiveContainer.ipa",
-   "size": 3531691,
+   "version": "3.8.16",
+   "versionDate": "2026-12-19T02:29:18Z",
+   "versionDescription": "同步上游修复：含多架构/旧切片的 IPA 签名失败、隐藏应用区点按误触验证。提供独立版与 +SideStore 整合版。软件内部版本号为 3.8.16。",
+   "downloadURL": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.3/LiveContainer.ipa",
+   "down": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.3/LiveContainer.ipa",
+   "size": 3530911,
    "minOSVersion": "15.0",
    "type": 0,
    "lock": "0",
    "isLanZouCloud": "0",
    "versions": [
     {
+     "version": "3.8.16",
+     "date": "2026-12-19T02:29:18Z",
+     "downloadURL": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.3/LiveContainer.ipa",
+     "size": 3530911,
+     "localizedDescription": "同步上游修复：含多架构/旧切片的 IPA 签名失败、隐藏应用区点按误触验证。提供独立版与 +SideStore 整合版。软件内部版本号为 3.8.16。",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "3.8.15",
      "date": "2026-12-15T10:03:02Z",
      "downloadURL": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.1/LiveContainer.ipa",
      "size": 3531691,
      "localizedDescription": "修复悬浮返回按钮 overlay 吞掉 guest 应用点击的问题。提供独立版与 +SideStore 整合版，未签名。软件内部版本号为 3.8.15。",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "1.0.0",
-     "date": "2026-12-15T07:47:57Z",
-     "downloadURL": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.0/LiveContainer.ipa",
-     "size": 3531225,
-     "localizedDescription": "基于 LiveContainer nightly 的重新设计版。\n\n- 主页主屏幕式网格，长按图标菜单，自由摆放\n- 自定义背景（深/浅分别设置），图标跟随系统深浅\n- 软件源：按源分组/平铺/可更新三分类，应用详情页，GitHub 仓库源，图标缓存\n- 下载改为图标进度样式\n- 模块可从 IPA 与已安装应用提取\n- 内置悬浮返回按钮，设置在软件设置里\n- 设置重新分类\n\n提供独立版与 +SideStore 整合版，未签名。软件内部版本号为 3.8.15。",
      "minOSVersion": "15.0"
     }
    ]
@@ -62,31 +62,31 @@
    "icon": "https://avatars.githubusercontent.com/LinkPass888",
    "tintColor": "007AFF",
    "category": "utilities",
-   "version": "3.8.15",
-   "versionDate": "2026-12-15T10:03:02Z",
-   "versionDescription": "修复悬浮返回按钮 overlay 吞掉 guest 应用点击的问题。提供独立版与 +SideStore 整合版，未签名。软件内部版本号为 3.8.15。",
-   "downloadURL": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.1/LiveContainer%2BSideStore.ipa",
-   "down": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.1/LiveContainer%2BSideStore.ipa",
-   "size": 22487924,
+   "version": "3.8.16",
+   "versionDate": "2026-12-19T02:29:18Z",
+   "versionDescription": "同步上游修复：含多架构/旧切片的 IPA 签名失败、隐藏应用区点按误触验证。提供独立版与 +SideStore 整合版。软件内部版本号为 3.8.16。",
+   "downloadURL": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.3/LiveContainer%2BSideStore.ipa",
+   "down": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.3/LiveContainer%2BSideStore.ipa",
+   "size": 22487148,
    "minOSVersion": "15.0",
    "type": 0,
    "lock": "0",
    "isLanZouCloud": "0",
    "versions": [
     {
+     "version": "3.8.16",
+     "date": "2026-12-19T02:29:18Z",
+     "downloadURL": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.3/LiveContainer%2BSideStore.ipa",
+     "size": 22487148,
+     "localizedDescription": "同步上游修复：含多架构/旧切片的 IPA 签名失败、隐藏应用区点按误触验证。提供独立版与 +SideStore 整合版。软件内部版本号为 3.8.16。",
+     "minOSVersion": "15.0"
+    },
+    {
      "version": "3.8.15",
      "date": "2026-12-15T10:03:02Z",
      "downloadURL": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.1/LiveContainer%2BSideStore.ipa",
      "size": 22487924,
      "localizedDescription": "修复悬浮返回按钮 overlay 吞掉 guest 应用点击的问题。提供独立版与 +SideStore 整合版，未签名。软件内部版本号为 3.8.15。",
-     "minOSVersion": "15.0"
-    },
-    {
-     "version": "1.0.0",
-     "date": "2026-12-15T07:47:57Z",
-     "downloadURL": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.0/LiveContainer%2BSideStore.ipa",
-     "size": 22487462,
-     "localizedDescription": "基于 LiveContainer nightly 的重新设计版。\n\n- 主页主屏幕式网格，长按图标菜单，自由摆放\n- 自定义背景（深/浅分别设置），图标跟随系统深浅\n- 软件源：按源分组/平铺/可更新三分类，应用详情页，GitHub 仓库源，图标缓存\n- 下载改为图标进度样式\n- 模块可从 IPA 与已安装应用提取\n- 内置悬浮返回按钮，设置在软件设置里\n- 设置重新分类\n\n提供独立版与 +SideStore 整合版，未签名。软件内部版本号为 3.8.15。",
      "minOSVersion": "15.0"
     }
    ]
